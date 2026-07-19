@@ -4,7 +4,7 @@
 
 - Learn Git
 1. initialize GIT
-    git init
+    git init (do this by going in to folder and then open the powershell or command prompt)
 2. Check Git status
     git status
 3. Tell Git to track the new file
@@ -26,7 +26,7 @@
         git add <filename>
     then, 
         git commit -m "nameOfSnapshot_iWantToSaveAs"
-    without 'add' , 'commit' cannot be performed.
+    without 'add' , 'commit' cannot be performed..
 
 7. First time:
         git push -u origin main

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <!-- app is using e25573471@gmail.com for website -->
+
+    <meta charset="UTF-8">  <!-- UTF-8 character encoding. e.g.:বাংলা.+हिन्दी, 日本語, 😀 etc might appear as garbage -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 
+        width=device-width → Make the page width equal to the device's screen width.
+        initial-scale=1.0 → Start with 100% zoom. 
+    -->
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Weather Now</title>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>🌤️ Weather Now</h1>
+            <button id="theme-toggle" class="theme-btn">🌙 Dark Mode</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <p class="subtitle">Search for any city in the world</p>
+            
+            <!-- Offline Banner -->
+            <div id="offline-banner" class="offline-banner" style="display: none;">
+                ⚠️ You are offline. Showing cached data if available.
+            </div>
+            
+            <form id="search-form" class="search-form">
+                <input type="text" id="city" name="city" placeholder="Enter city name..." required>
+                <button type="submit" class="search-btn">Search</button>
+            </form>
+            
+            <!-- Recent Cities Suggestions -->
+            <div id="recent-cities" class="recent-cities"></div>
+        </section>
+
+        <section id="weather-display" class="weather-display">
+            <div class="welcome-message">
+                <p>🌍 Search for a city to see weather</p>
+                <p class="hint">Try: London, Tokyo, New York</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Weather data by OpenWeatherMap</p>
+    </footer>
+
+    <script type="module" src="mainScript.js"></script>
+</body>
+</html>
